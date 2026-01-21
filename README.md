@@ -17,22 +17,6 @@ Then explore:
 
 ---
 
-## Advanced Guides
-
-Once you're running local LLMs, level up with these:
-
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Prompt Library](prompt-library/) | Build reusable, tested prompts |
-| [Expert Personas](expert-personas/) | Make LLMs smarter with expert roles |
-| [Governance System](governance-system/) | Validate ideas before building |
-| [LLM Stack Config](llm-stack-config/) | Multi-model setup across machines |
-| [Expert Consultation Tool](expert-consultation-tool/) | Automated multi-model review |
-
-Each guide is fractal: Overview → Components → Quickstart → Deep Dives.
-
----
-
 ## The Promise
 
 You can run AI models on your own computer. No cloud. No subscription. No sending your data to anyone. The same technology that powers ChatGPT, but running in your house.
@@ -57,20 +41,14 @@ This guide is fractal - click to zoom in, backlinks to zoom out.
 
 ```
 📁 This Guide
-├── 01-overview.md           ← What and why
-├── 02-components.md         ← The parts
-├── 03-quickstart.md         ← Get running NOW
-├── 04-details/              ← Deep dives
-│   ├── ollama.md
-│   ├── models.md
-│   ├── hardware.md
-│   └── use-cases.md
-│
-├── prompt-library/          ← Build reusable prompts
-├── expert-personas/         ← Expert roles for better output
-├── governance-system/       ← Validate before building
-├── llm-stack-config/        ← Multi-model architecture
-└── expert-consultation-tool/ ← Automated review system
+├── 01-overview.md      ← What and why (you are here)
+├── 02-components.md    ← The parts
+├── 03-quickstart.md    ← Get running NOW
+└── 04-details/         ← Deep dives
+    ├── ollama.md
+    ├── models.md
+    ├── hardware.md
+    └── use-cases.md
 ```
 
 ---
